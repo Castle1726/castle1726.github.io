@@ -20,3 +20,7 @@ Personal portfolio for Dyson Castillo – Computer Science & Cybersecurity stude
    ```bash
    npm run build
    ```
+
+## Deploy to GitHub Pages
+
+The `Deploy to GitHub Pages` workflow builds the site and publishes the generated `dist/` directory whenever changes are pushed to `main`. In the repository's **Settings → Pages**, set the build and deployment source to **GitHub Actions**.
